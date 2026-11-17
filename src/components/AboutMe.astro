@@ -1,12 +1,12 @@
 ---
 import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
-import aboutImage from "../assets/killua.jpg";
+import aboutImage from "../assets/about-portrait.png";
 ---
 
 <section
     id="about"
-    class="relative py-20 md:py-32 px-5 desktop:px-16 max-w-[1280px] mx-auto"
+    class="relative scroll-mt-20 pt-8 pb-20 md:pt-12 md:pb-32 px-5 desktop:px-16 max-w-[1280px] mx-auto"
 >
     <!-- Continuation of the hero color band, fading out halfway through this section -->
     <div
@@ -14,16 +14,13 @@ import aboutImage from "../assets/killua.jpg";
     >
     </div>
     <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16 items-center">
-        <!-- Left Column: Technical Blueprint & Code Architecture Card -->
+        <!-- Left Column: Transparent Portrait -->
         <div class="col-span-1 md:col-span-6 relative">
-            <!-- Single Photo Card -->
-            <div
-                class="about-photo relative rounded-3xl overflow-hidden shadow-xl shadow-on-surface/[0.05] border border-white/40"
-            >
+            <div class="about-photo relative flex justify-center">
                 <Image
                     src={aboutImage}
                     alt="Namry Ayu Safitri"
-                    class="about-photo-img w-full aspect-[4/3] object-cover object-center"
+                    class="about-photo-img w-full max-w-[360px] h-auto"
                     loading="lazy"
                 />
             </div>
@@ -33,7 +30,7 @@ import aboutImage from "../assets/killua.jpg";
         <div class="col-span-1 md:col-span-6 flex flex-col gap-6">
             <div class="flex flex-col gap-2">
                 <span
-                    class="about-label text-sm font-bold tracking-widest text-primary uppercase"
+                    class="about-label text-sm font-bold tracking-widest text-accent uppercase"
                     >About Me</span
                 >
                 <h3
@@ -57,11 +54,11 @@ import aboutImage from "../assets/killua.jpg";
             </p>
 
             <p class="about-p2 text-body-md text-on-surface-variant/80 leading-relaxed">
-                Outside of code, I'm a proud cheese addict, and blue is my
-                favorite color, which likely explains this site. At college I'm
-                collecting as many achievements as I can, certificates included.
-                Most of all, I want what I build to be clean, easy to use, and
-                solve a real problem.
+                Outside of code, I'm a proud cheese addict, and the palette
+                here is a pretty good clue. At college I'm collecting as many
+                achievements as I can, certificates included. Most of all, I
+                want what I build to be clean, easy to use, and solve a real
+                problem.
             </p>
 
             <div class="pt-4">

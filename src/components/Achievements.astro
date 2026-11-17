@@ -11,9 +11,10 @@ import p4Certificate from "../assets/SERTIF_P4.jpeg";
 import markodingCertificate from "../assets/SERTIF_MARKODING.jpeg";
 import designCertificate from "../assets/SERTIF_DESIGN.jpeg";
 import datathonCertificate from "../assets/SERTIF_DATATHON.jpeg";
+import formfestCertificate from "../assets/SERTIF_FORMFEST.jpeg";
 
 const featuredAchievement = {
-  number: "03",
+  number: "01",
   title: "Favorite Winner · IITC Web Development Competition",
   category: "Web Development · National Level",
   year: "2025",
@@ -29,7 +30,22 @@ const featuredAchievement = {
 
 const highlightedAchievements = [
   {
-    number: "01",
+    number: "02",
+    title: "Top 10 Finalist & 4th Place · FORMFEST 2026",
+    category: "Business Plan Competition · National Level",
+    year: "2026",
+    type: "4th Place",
+    description:
+      "Finished 4th and reached the Top 10 out of around 70 participants in the Business Plan Competition at FORMFEST 2026, organized by FORMASIKIP UPN Veteran Jakarta. With team AXIORA, proposed an AI-based demand prediction and dynamic pricing system to prevent food waste in culinary MSMEs, built with Flutter and Dart. Served as Team Leader and Full-Stack Developer.",
+    label: "Achievement",
+    result: "Top 10 Finalist · 4th Place",
+    icon: "mdi:lightbulb-on-outline",
+    image: formfestCertificate,
+    imageAlt:
+      "Certificate for Top 10 Finalist and 4th Place · Business Plan Competition FORMFEST 2026",
+  },
+  {
+    number: "03",
     title: "Gold Medal · Padjadjaran Smart Minds Competition",
     category: "History Competition",
     year: "2025",
@@ -43,7 +59,7 @@ const highlightedAchievements = [
     imageAlt: "Certificate for Gold Medal · Padjadjaran Smart Minds Competition",
   },
   {
-    number: "02",
+    number: "04",
     title: "Finalist / Silver · International Science Qualification Olympiad",
     category: "Mathematics Competition",
     year: "2025",
@@ -57,7 +73,7 @@ const highlightedAchievements = [
     imageAlt: "Certificate for Finalist / Silver · International Science Qualification Olympiad",
   },
   {
-    number: "04",
+    number: "05",
     title: "Finalist · Olympiad National Event Mahasiswa (ONEXMA)",
     category: "Informatics Competition",
     year: "2026",
@@ -74,7 +90,7 @@ const highlightedAchievements = [
 
 const certificateHighlights = [
   {
-    number: "05",
+    number: "06",
     title: "JIHS Developer Bootcamp 2025",
     category: "Industry Class · Software Development",
     year: "2025",
@@ -88,7 +104,7 @@ const certificateHighlights = [
     imageAlt: "Certificate for JIHS Developer Bootcamp 2025",
   },
   {
-    number: "06",
+    number: "07",
     title: "Basic Course Preliminary Round · Full Stack Web Development",
     category: "Perempuan Inovasi 2025",
     year: "2025",
@@ -119,7 +135,7 @@ const certificateHighlights = [
 
 const additionalCertificates = [
   {
-    number: "07",
+    number: "09",
     title: "Top 10 Team · Demo Day Innovation Challenge",
     category: "Generasi Terampil 2023",
     year: "2024",
@@ -133,7 +149,7 @@ const additionalCertificates = [
     imageAlt: "Certificate for Top 10 Team · Demo Day Innovation Challenge Generasi Terampil 2023",
   },
   {
-    number: "09",
+    number: "10",
     title: "Designing Using Adobe Illustrator for Beginner",
     category: "UI & Graphic Design",
     year: "2024",
@@ -147,7 +163,7 @@ const additionalCertificates = [
     imageAlt: "Certificate for Designing Using Adobe Illustrator for Beginner",
   },
   {
-    number: "10",
+    number: "11",
     title: "DATATHON 2026 · Final Day & Seminar Participant",
     category: "RISTEK · Fakultas Ilmu Komputer UI",
     year: "2026",
@@ -169,7 +185,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
 
 <section id="achievements" class="py-16 md:py-24 px-5 desktop:px-16 max-w-[1280px] mx-auto overflow-hidden">
   <div class="mb-10 md:mb-14 max-w-2xl flex flex-col gap-3">
-      <span class="ach-label text-sm font-bold tracking-widest text-primary uppercase">Achievements</span>
+      <span class="ach-label text-sm font-bold tracking-widest text-accent uppercase">Achievements</span>
       <h3 class="ach-title text-3xl md:text-5xl font-extrabold tracking-tight text-on-background leading-tight">
         Certificates & <br /> Milestones
       </h3>
@@ -183,7 +199,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
       {achievements.map((achievement, index) => (
         <article
           class:list={[
-            "ach-card group overflow-hidden rounded-3xl border border-outline-variant/30 bg-surface-container-lowest p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_8px_28px_rgba(0,0,0,0.06)]",
+            "ach-card group overflow-hidden rounded-3xl border border-outline-variant/30 bg-surface-container-lowest p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-accent/30 hover:shadow-[0_8px_28px_rgba(0,0,0,0.06)]",
             index >= itemsPerPage && "hidden",
           ]}
           data-achievement-card
@@ -212,7 +228,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
                 <div class="relative h-full p-4">
                   <div class="absolute inset-0 blueprint-grid opacity-20"></div>
                   <div class="relative z-10 flex h-full flex-col justify-between rounded-xl bg-surface-container-lowest/75 p-4 shadow-inner">
-                    <Icon name={achievement.icon} class="h-7 w-7 text-primary" />
+                    <Icon name={achievement.icon} class="h-7 w-7 text-accent" />
                     <div>
                       <p class="text-[10px] font-black uppercase tracking-widest text-on-surface-variant/55">
                         Certificate Photo
@@ -226,7 +242,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
 
             <div class="flex min-h-[178px] flex-1 flex-col">
               <div class="flex items-center gap-2">
-                <span class="rounded-lg bg-primary/10 px-2 py-1 text-xs font-black text-primary">{achievement.number}</span>
+                <span class="rounded-lg bg-primary/10 px-2 py-1 text-xs font-black text-accent">{achievement.number}</span>
                 <span class="rounded-full bg-surface-container px-3 py-1 text-xs font-bold text-on-surface-variant">
                   {achievement.year} · {achievement.type}
                 </span>
@@ -235,17 +251,17 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
               <h4 class="mt-3 line-clamp-2 text-[17px] font-extrabold tracking-tight text-on-background leading-snug">
                 {achievement.title}
               </h4>
-              <p class="mt-2 text-xs font-black uppercase tracking-wide text-primary">
+              <p class="mt-2 text-xs font-black uppercase tracking-wide text-accent">
                 {achievement.category}
               </p>
 
               <div class="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-5 text-xs font-semibold text-on-surface-variant">
                 <span class="inline-flex items-center gap-1.5">
-                  <Icon name="mdi:calendar-month-outline" class="h-4 w-4 text-primary/70" />
+                  <Icon name="mdi:calendar-month-outline" class="h-4 w-4 text-accent/70" />
                   {achievement.year}
                 </span>
                 <span class="inline-flex items-center gap-1.5">
-                  <Icon name="mdi:tag-outline" class="h-4 w-4 text-primary/70" />
+                  <Icon name="mdi:tag-outline" class="h-4 w-4 text-accent/70" />
                   {achievement.result}
                 </span>
               </div>
@@ -263,7 +279,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
       <div class="flex items-center justify-center gap-2 flex-wrap" aria-label="Achievement pagination">
         <button
           type="button"
-          class="achievement-nav-btn flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant transition-colors hover:border-primary/40 hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+          class="achievement-nav-btn flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant transition-colors hover:border-accent/40 hover:text-accent disabled:cursor-not-allowed disabled:opacity-40"
           data-achievement-prev
           disabled
           aria-label="Previous achievements page"
@@ -277,8 +293,8 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
             class:list={[
               "achievement-page-btn h-10 min-w-10 rounded-full border px-4 text-sm font-bold transition-all duration-200",
               index === 0
-                ? "border-primary bg-primary text-on-primary shadow-lg shadow-primary/20"
-                : "border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant hover:border-primary/40 hover:text-primary",
+                ? "border-accent bg-primary text-on-primary shadow-lg shadow-primary/20"
+                : "border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant hover:border-accent/40 hover:text-accent",
             ]}
             data-achievement-page-button
             data-page={index + 1}
@@ -290,7 +306,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
 
         <button
           type="button"
-          class="achievement-nav-btn flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant transition-colors hover:border-primary/40 hover:text-primary disabled:cursor-not-allowed disabled:opacity-40"
+          class="achievement-nav-btn flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant/40 bg-surface-container-lowest text-on-surface-variant transition-colors hover:border-accent/40 hover:text-accent disabled:cursor-not-allowed disabled:opacity-40"
           data-achievement-next
           aria-label="Next achievements page"
         >
@@ -473,7 +489,7 @@ const totalPages = Math.ceil(achievements.length / itemsPerPage);
         const isAvailable = buttonPage <= totalPages;
         button.classList.toggle("hidden", !isAvailable);
         button.setAttribute("aria-pressed", String(isActive));
-        button.classList.toggle("border-primary", isActive);
+        button.classList.toggle("border-accent", isActive);
         button.classList.toggle("bg-primary", isActive);
         button.classList.toggle("text-on-primary", isActive);
         button.classList.toggle("shadow-lg", isActive);

@@ -1,53 +1,54 @@
 ---
 name: Blueprint Portfolio
 colors:
-  surface: '#f8f9fa'
-  surface-dim: '#d9dadb'
-  surface-bright: '#f8f9fa'
+  surface: '#fdf7f9'
+  surface-dim: '#f0dfe4'
+  surface-bright: '#fffbfc'
   surface-container-lowest: '#ffffff'
-  surface-container-low: '#f3f4f5'
-  surface-container: '#edeeef'
-  surface-container-high: '#e7e8e9'
-  surface-container-highest: '#e1e3e4'
-  on-surface: '#191c1d'
-  on-surface-variant: '#434655'
-  inverse-surface: '#2e3132'
-  inverse-on-surface: '#f0f1f2'
-  outline: '#747686'
-  outline-variant: '#c4c5d7'
-  surface-tint: '#2151da'
-  primary: '#0037b0'
-  on-primary: '#ffffff'
-  primary-container: '#1d4ed8'
-  on-primary-container: '#cad3ff'
-  inverse-primary: '#b7c4ff'
-  secondary: '#516070'
+  surface-container-low: '#fbf1f4'
+  surface-container: '#f7e8ed'
+  surface-container-high: '#f2dfe6'
+  surface-container-highest: '#ecd5de'
+  on-surface: '#2a121a'
+  on-surface-variant: '#5b3a45'
+  inverse-surface: '#362029'
+  inverse-on-surface: '#fdf7f9'
+  outline: '#9a7a85'
+  outline-variant: '#e6cdd5'
+  surface-tint: '#f7b8cb'
+  primary: '#f7b8cb'
+  on-primary: '#3a0f1f'
+  primary-container: '#e59db4'
+  on-primary-container: '#2a0a16'
+  accent: '#b02a5b'
+  inverse-primary: '#b02a5b'
+  secondary: '#7a5560'
   on-secondary: '#ffffff'
-  secondary-container: '#d5e4f8'
-  on-secondary-container: '#576676'
-  tertiary: '#3e4555'
+  secondary-container: '#fbe0e8'
+  on-secondary-container: '#5e3a45'
+  tertiary: '#6a5058'
   on-tertiary: '#ffffff'
-  tertiary-container: '#555c6e'
-  on-tertiary-container: '#ced5ea'
+  tertiary-container: '#8a6a74'
+  on-tertiary-container: '#ffe4ec'
   error: '#ba1a1a'
   on-error: '#ffffff'
   error-container: '#ffdad6'
   on-error-container: '#93000a'
-  primary-fixed: '#dce1ff'
-  primary-fixed-dim: '#b7c4ff'
-  on-primary-fixed: '#001551'
-  on-primary-fixed-variant: '#0039b5'
-  secondary-fixed: '#d5e4f8'
-  secondary-fixed-dim: '#b9c8db'
-  on-secondary-fixed: '#0e1d2b'
-  on-secondary-fixed-variant: '#3a4858'
-  tertiary-fixed: '#dce2f7'
-  tertiary-fixed-dim: '#c0c6db'
-  on-tertiary-fixed: '#141b2b'
-  on-tertiary-fixed-variant: '#404758'
-  background: '#f8f9fa'
-  on-background: '#191c1d'
-  surface-variant: '#e1e3e4'
+  primary-fixed: '#ffd9e4'
+  primary-fixed-dim: '#f7b8cb'
+  on-primary-fixed: '#3d0a1e'
+  on-primary-fixed-variant: '#8e1e48'
+  secondary-fixed: '#fbe0e8'
+  secondary-fixed-dim: '#f2c6d4'
+  on-secondary-fixed: '#2a121a'
+  on-secondary-fixed-variant: '#5e3a45'
+  tertiary-fixed: '#f3dfe5'
+  tertiary-fixed-dim: '#dcc0c9'
+  on-tertiary-fixed: '#241319'
+  on-tertiary-fixed-variant: '#544049'
+  background: '#fdf7f9'
+  on-background: '#2a121a'
+  surface-variant: '#ecd5de'
 typography:
   display-xl:
     fontFamily: Plus Jakarta Sans
@@ -113,18 +114,19 @@ The design system embodies a **Modern Professional** aesthetic tailored for high
 
 The visual narrative is defined by:
 - **Structure & Precision:** A pervasive grid background suggests a methodical, systematic approach to design.
-- **Dynamic Professionalism:** High-contrast typography and a vibrant royal blue accent create an energetic yet trustworthy atmosphere.
+- **Dynamic Professionalism:** High-contrast typography and a soft rose accent create a warm yet trustworthy atmosphere.
 - **Layered Clarity:** Use of large-scale background text ("ETHAN", "DESIGNER") adds depth and environmental storytelling without cluttering the functional UI layers.
 - **Human-Centricity:** Large, high-quality photography and rounded UI elements soften the technical grid, making the professional expertise feel accessible.
 
 ## Colors
-The palette is rooted in a "Deep Tech Blue" theme, utilizing high-saturation accents against a pristine, neutral canvas.
+The palette is rooted in a "Soft Blush" theme, using a rose accent against a warm, rose-tinted canvas.
 
-- **Primary (Royal Blue):** Used for primary actions, buttons, and critical highlights to drive engagement.
-- **Secondary (Sky Tint):** Used for subtle background gradients, hover states, and light containers to maintain a soft, airy feel.
-- **Tertiary (Ink Black):** Reserved for primary headings and body text to ensure maximum legibility and a grounded feel.
-- **Neutral/Surface:** A range of cool whites and light greys used for card backgrounds and the technical grid lines.
-- **Accents:** Occasional use of light blue-to-white gradients to create depth in the "hero" and "footer" sections.
+- **Primary (Blush Pink):** Used for filled actions and accents. Dark plum text keeps the soft pink readable.
+- **Accent (Rose):** Used for text, icons, and borders that sit directly on light surfaces.
+- **Secondary (Blush Tint):** Used for subtle background gradients, hover states, and light containers to maintain a soft, airy feel.
+- **Tertiary (Ink Plum):** Reserved for primary headings and body text to ensure maximum legibility and a grounded feel.
+- **Neutral/Surface:** A range of warm rose-tinted whites and light pinks used for card backgrounds and the technical grid lines.
+- **Accents:** Occasional use of light rose-to-white gradients to create depth in the "hero" and "footer" sections.
 
 ## Typography
 The system utilizes **Plus Jakarta Sans** exclusively to achieve a modern, geometric, yet friendly appearance. 
@@ -161,8 +163,8 @@ The shape language is **Softly Rounded**, balancing the rigid 90-degree angles o
 ## Components
 
 ### Buttons
-- **Primary:** Pill-shaped, royal blue background, white text, and a right-pointing arrow icon for "CTA" clarity.
-- **Outline:** Pill-shaped, thin blue border, blue text. Used for secondary actions.
+- **Primary:** Pill-shaped, soft pink background, dark plum text, and a right-pointing arrow icon for "CTA" clarity.
+- **Outline:** Pill-shaped, thin rose border, rose text. Used for secondary actions.
 - **Icon Buttons:** Circular white backgrounds with centered icons, used for social media links.
 
 ### Cards (Service/Portfolio)
@@ -171,12 +173,12 @@ The shape language is **Softly Rounded**, balancing the rigid 90-degree angles o
 - Top-aligned numerical indicators (e.g., "01", "02") in a light grey font to establish sequence.
 
 ### Testimonials
-- Uses a large-scale quotation mark in the primary blue as a decorative anchor.
+- Uses a large-scale quotation mark in the accent rose as a decorative anchor.
 - High-contrast between the quote (Body LG) and the attribution (Body MD Bold).
 
 ### Input Fields
 - Clean, 1px bordered boxes with `rounded-md` corners.
-- Focused state should use the primary blue for the border and a subtle light-blue glow.
+- Focused state should use the accent rose for the border and a subtle rose glow.
 
 ### Stats Block
 - Horizontally aligned on desktop, vertically stacked on mobile.
