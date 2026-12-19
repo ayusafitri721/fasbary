@@ -9,10 +9,8 @@ import icon from 'astro-icon';
 
 // https://astro.build/config
 export default defineConfig({
-  // Default static output renders pages, the CV-check API routes run on demand.
-  adapter: vercel({
-    includeFiles: ['private/cv-namry-ayu-safitri.pdf'],
-  }),
+  // The site renders as static pages and assets, deployed on Vercel.
+  adapter: vercel(),
   vite: {
     plugins: [
       tailwindcss(),

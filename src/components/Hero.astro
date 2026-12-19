@@ -1,7 +1,6 @@
 ---
 import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
-import CvDownload from "../components/CvDownload.astro";
 import avatarImage from "../assets/hero-portrait.jpeg";
 ---
 
@@ -60,18 +59,27 @@ import avatarImage from "../assets/hero-portrait.jpeg";
 
                 <div class="hero-actions flex flex-col sm:flex-row md:flex-col lg:flex-row gap-3 items-center md:items-start mt-2">
                     <a
-                        href="https://wa.me/6281220178122?text=Hi%20Namry!%20Saya%20tertarik%20untuk%20mengajak%20kolaborasi%20dengan%20kamu.%20Boleh%20kita%20diskusi%20lebih%20lanjut%3F"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="hero-btn inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary text-sm font-medium px-6 py-3 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-md hover:shadow-lg group"
+                        href="/downloads/portfolio-namry-ayu-safitri.pdf"
+                        download="portfolio-namry-ayu-safitri.pdf"
+                        class="hero-btn inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary text-sm font-medium px-6 py-3 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-md hover:shadow-lg group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                     >
-                        Get in Touch
+                        Download Portfolio
                         <Icon
-                            name="mdi:arrow-right"
-                            class="w-4 h-4 transition-transform group-hover:translate-x-1"
+                            name="mdi:download"
+                            class="w-4 h-4 transition-transform group-hover:translate-y-0.5"
                         />
                     </a>
-                    <CvDownload />
+                    <a
+                        href="/downloads/cv-namry-ayu-safitri.pdf"
+                        download="cv-namry-ayu-safitri.pdf"
+                        class="hero-btn inline-flex items-center gap-2 bg-primary hover:bg-primary-container text-on-primary text-sm font-medium px-6 py-3 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-md hover:shadow-lg group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                        Download CV
+                        <Icon
+                            name="mdi:download"
+                            class="w-4 h-4 transition-transform group-hover:translate-y-0.5"
+                        />
+                    </a>
                 </div>
             </div>
 
