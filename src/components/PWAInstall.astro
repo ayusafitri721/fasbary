@@ -15,7 +15,7 @@
   <div class="min-w-0 flex-1">
     <p class="text-sm font-extrabold leading-none text-on-background">Install Fasbary App</p>
     <p id="pwa-install-desc" class="mt-1 line-clamp-2 text-xs leading-relaxed text-on-surface-variant">
-      Install agar akses lebih cepat & bisa offline.
+      Install for faster access and offline use.
     </p>
   </div>
   <div class="flex shrink-0 items-center gap-2">
@@ -25,7 +25,7 @@
       class="rounded-full px-3.5 py-2 text-xs font-bold text-on-surface-variant hover:bg-surface-container transition-colors"
       aria-label="Dismiss install"
     >
-      Nanti
+      Later
     </button>
     <button
       id="pwa-install-action"
@@ -101,10 +101,10 @@
   const updateForPlatform = () => {
     isIos = isIosDevice();
     if (isIos && !isStandalone()) {
-      if (desc) desc.textContent = 'Tap Share → Add to Home Screen untuk install.';
-      if (installBtn) installBtn.textContent = 'Cara Install';
+      if (desc) desc.textContent = 'Tap Share → Add to Home Screen to install.';
+      if (installBtn) installBtn.textContent = 'How to Install';
     } else {
-      if (desc) desc.textContent = 'Install agar akses lebih cepat & bisa offline.';
+      if (desc) desc.textContent = 'Install for faster access and offline use.';
       if (installBtn) installBtn.textContent = 'Install';
     }
   };
@@ -113,7 +113,7 @@
     e.preventDefault();
     deferredPrompt = e;
     // keep Install label when prompt available
-    if (desc) desc.textContent = 'Install agar akses lebih cepat & bisa offline.';
+    if (desc) desc.textContent = 'Install for faster access and offline use.';
     if (installBtn) installBtn.textContent = 'Install';
   });
 
@@ -137,9 +137,9 @@
   const showFallbackInstruction = () => {
     isIos = isIosDevice();
     if (isIos) {
-      alert('Cara install di iPhone/iPad:\n1. Tap tombol Share (kotak + panah)\n2. Pilih "Add to Home Screen"\n3. Tap Add');
+      alert('How to install on iPhone/iPad:\n1. Tap the Share button (square + arrow)\n2. Choose "Add to Home Screen"\n3. Tap Add');
     } else {
-      alert('Cara install:\n• Chrome/Edge Desktop: klik ikon Install di address bar atau menu ⋮ → Install app\n• Android Chrome: menu ⋮ → Install app / Add to Home Screen');
+      alert('How to install:\n• Chrome/Edge Desktop: click the Install icon in the address bar or ⋮ menu → Install app\n• Android Chrome: ⋮ menu → Install app / Add to Home Screen');
     }
   };
 
