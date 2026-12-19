@@ -15,8 +15,63 @@ import padanAppImage from "../assets/padan_app.jpeg";
 import padanApp2Image from "../assets/padan_app_2.png";
 import padanWebImage from "../assets/padan_web.png";
 import padanWeb2Image from "../assets/padan_web_2.png";
+import nalarinImage from "../assets/nalarin.png";
 
 const featuredProjects = [
+  {
+    title: "Nalarin",
+    category: "Interactive Digital Learning Platform",
+    year: "2026",
+    role: "Solo Developer / Full-Stack Developer / UI/UX Designer",
+    description:
+      "An interactive digital learning platform built independently for Website Development Horizon 2026. Helps students prepare for SNBT, SKD, and TKA through interactive learning materials, visualizations, simulations, and gamified activities, with personalized progress tracking and collaborative features.",
+    focus: ["SNBT, SKD & TKA Prep", "Interactive Simulations", "Gamified Learning"],
+    technologies: [
+      "React 19",
+      "TypeScript",
+      "Vite 7",
+      "React Router v7",
+      "Tailwind CSS v4",
+      "Zustand",
+      "TanStack Query",
+      "Supabase",
+      "PostgreSQL",
+      "Recharts",
+      "Vitest",
+    ],
+    icon: "mdi:book-open-page-variant-outline",
+    image: nalarinImage,
+    filterCategories: ["full-stack", "web"],
+    githubUrl: "https://github.com/ayusafitri721/nalarin",
+    demoUrl: "https://nalarin-seven.vercel.app/",
+  },
+  {
+    title: "PADAN",
+    category: "Mobile App Development",
+    platform: "Fullstack Platform",
+    year: "2026",
+    role: "UI/UX Designer & Fullstack Developer",
+    description:
+      "AI-driven demand forecasting and dynamic pricing mobile application tailored for culinary SMEs to prevent food waste through real-time inventory tracking and proactive daily production planning.",
+    focus: ["AI Forecasting", "Dynamic Pricing", "Food Waste Prevention"],
+    technologies: [
+      "Flutter",
+      "Mobile UI",
+      "Figma",
+      "Prototyping",
+      "Food Tech",
+      "Micro-interactions",
+      "Design Systems",
+      "Cross-Platform",
+    ],
+    icon: "mdi:cellphone",
+    image: null,
+    images: [padanAppImage, padanApp2Image],
+    filterCategories: ["full-stack", "mobile"],
+    githubUrl: "https://github.com/baradika/padan_app",
+    demoUrl:
+      "https://github.com/baradika/padan_app/releases/download/v1.0.0-demo/app-arm64-v8a-release.apk",
+  },
   {
     title: "Rahmah Travel",
     category: "Full-Stack Platform",
@@ -50,33 +105,6 @@ const featuredProjects = [
 ];
 
 const supportingProjects = [
-  {
-    title: "PADAN",
-    category: "Mobile App Development",
-    platform: "Fullstack Platform",
-    year: "2026",
-    role: "UI/UX Designer & Fullstack Developer",
-    description:
-      "AI-driven demand forecasting and dynamic pricing mobile application tailored for culinary SMEs to prevent food waste through real-time inventory tracking and proactive daily production planning.",
-    focus: ["AI Forecasting", "Dynamic Pricing", "Food Waste Prevention"],
-    technologies: [
-      "Flutter",
-      "Mobile UI",
-      "Figma",
-      "Prototyping",
-      "Food Tech",
-      "Micro-interactions",
-      "Design Systems",
-      "Cross-Platform",
-    ],
-    icon: "mdi:cellphone",
-    image: null,
-    images: [padanAppImage, padanApp2Image],
-    filterCategories: ["full-stack", "mobile"],
-    githubUrl: "https://github.com/baradika/padan_app",
-    demoUrl:
-      "https://github.com/baradika/padan_app/releases/download/v1.0.0-demo/app-arm64-v8a-release.apk",
-  },
   {
     title: "PADAN",
     category: "Web Dashboard Development",
@@ -454,7 +482,7 @@ const filterCounts = Object.fromEntries(
                 {project.platform ?? "Supporting Project"}
               </span>
               <p class="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant/70">
-                0{index + 3} / {project.category}
+                0{featuredProjects.length + index + 1} / {project.category}
               </p>
             </div>
             <span class="rounded-full border border-outline-variant/30 bg-surface px-3 py-1.5 text-xs font-bold text-on-background">
