@@ -72,14 +72,50 @@ import { Icon } from "astro-icon/components";
                 <Icon name="mdi:weather-sunny" class="w-6 h-6 hidden" id="theme-icon-light" />
             </button>
 
-            <a
-                href="/downloads/cv-namry-ayu-safitri.pdf"
-                download="cv-namry-ayu-safitri.pdf"
-                class="hidden sm:inline-flex items-center justify-center gap-2 bg-primary text-on-primary text-sm font-medium px-6 py-2.5 rounded-full hover:bg-primary-container transition-all hover:scale-105 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-                Download CV
-                <Icon name="mdi:download" class="w-4 h-4" />
-            </a>
+            <div id="download-menu" class="relative hidden sm:block">
+                <button
+                    type="button"
+                    id="download-menu-toggle"
+                    class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary text-sm font-medium px-6 py-2.5 rounded-full hover:bg-primary-container transition-all hover:scale-105 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    aria-expanded="false"
+                    aria-haspopup="menu"
+                    aria-controls="download-menu-panel"
+                >
+                    Download
+                    <Icon
+                        name="mdi:chevron-down"
+                        class="download-chevron w-4 h-4 transition-transform duration-200"
+                    />
+                </button>
+
+                <div
+                    id="download-menu-panel"
+                    class="hidden absolute right-0 mt-2 w-60 rounded-2xl border border-outline-variant/30 bg-surface-container-lowest p-2 shadow-lg"
+                    role="menu"
+                    aria-labelledby="download-menu-toggle"
+                >
+                    <a
+                        href="/downloads/cv-namry-ayu-safitri.pdf"
+                        download="cv-namry-ayu-safitri.pdf"
+                        role="menuitem"
+                        class="flex min-h-[44px] items-center gap-3 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-on-background hover:bg-secondary-container/60 hover:text-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                        <Icon name="mdi:file-document-outline" class="w-4 h-4 text-accent" />
+                        <span class="flex-1">Download CV</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wide text-on-surface-variant/70">PDF</span>
+                    </a>
+                    <a
+                        href="/downloads/portfolio-namry-ayu-safitri.pdf"
+                        download="portfolio-namry-ayu-safitri.pdf"
+                        role="menuitem"
+                        class="flex min-h-[44px] items-center gap-3 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-on-background hover:bg-secondary-container/60 hover:text-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                        <Icon name="mdi:briefcase-outline" class="w-4 h-4 text-accent" />
+                        <span class="flex-1">Download Portfolio</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wide text-on-surface-variant/70">PDF</span>
+                    </a>
+                </div>
+            </div>
 
             <!-- Mobile Menu Toggle -->
             <button
@@ -139,14 +175,25 @@ import { Icon } from "astro-icon/components";
                 data-nav="contact"
                 >Contact</a
             >
-            <a
-                href="/downloads/cv-namry-ayu-safitri.pdf"
-                download="cv-namry-ayu-safitri.pdf"
-                class="mobile-link inline-flex w-full items-center justify-center gap-2 bg-primary text-on-primary text-base font-medium py-3 rounded-full hover:bg-primary-container transition-colors mt-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-                Download CV
-                <Icon name="mdi:download" class="w-5 h-5" />
-            </a>
+            <div class="mt-2 flex flex-col gap-2 border-t border-outline-variant/20 pt-4">
+                <span class="text-xs font-bold uppercase tracking-wide text-on-surface-variant">Download</span>
+                <a
+                    href="/downloads/cv-namry-ayu-safitri.pdf"
+                    download="cv-namry-ayu-safitri.pdf"
+                    class="mobile-link inline-flex w-full items-center justify-center gap-2 bg-primary text-on-primary text-base font-medium py-3 rounded-full hover:bg-primary-container transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                    Download CV
+                    <Icon name="mdi:download" class="w-5 h-5" />
+                </a>
+                <a
+                    href="/downloads/portfolio-namry-ayu-safitri.pdf"
+                    download="portfolio-namry-ayu-safitri.pdf"
+                    class="mobile-link inline-flex w-full items-center justify-center gap-2 border border-outline-variant/40 text-on-background text-base font-medium py-3 rounded-full hover:bg-secondary-container/60 hover:text-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                    Download Portfolio
+                    <Icon name="mdi:download" class="w-5 h-5" />
+                </a>
+            </div>
         </nav>
     </div>
 </header>
@@ -175,6 +222,9 @@ import { Icon } from "astro-icon/components";
     #mobile-menu .nav-link.active {
         color: var(--color-accent);
         font-weight: 700;
+    }
+    #download-menu-toggle[aria-expanded="true"] .download-chevron {
+        transform: rotate(180deg);
     }
 </style>
 
@@ -309,4 +359,69 @@ import { Icon } from "astro-icon/components";
     });
 
     syncThemeUI();
+
+    // Desktop download dropdown
+    const downloadMenu = document.getElementById("download-menu");
+    const downloadToggle = document.getElementById("download-menu-toggle");
+    const downloadPanel = document.getElementById("download-menu-panel");
+    const downloadItems = downloadPanel
+        ? Array.from(downloadPanel.querySelectorAll<HTMLAnchorElement>('[role="menuitem"]'))
+        : [];
+
+    const closeDownloadMenu = (returnFocus = false) => {
+        if (!downloadPanel || !downloadToggle) return;
+        downloadPanel.classList.add("hidden");
+        downloadToggle.setAttribute("aria-expanded", "false");
+        if (returnFocus) downloadToggle.focus();
+    };
+
+    const openDownloadMenu = (focusFirst = false) => {
+        if (!downloadPanel || !downloadToggle) return;
+        downloadPanel.classList.remove("hidden");
+        downloadToggle.setAttribute("aria-expanded", "true");
+        if (focusFirst) downloadItems[0]?.focus();
+    };
+
+    downloadToggle?.addEventListener("click", () => {
+        const isOpen = downloadPanel ? !downloadPanel.classList.contains("hidden") : false;
+        if (isOpen) closeDownloadMenu();
+        else openDownloadMenu();
+    });
+
+    downloadToggle?.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown") {
+            e.preventDefault();
+            openDownloadMenu(true);
+        } else if (e.key === "Escape") {
+            closeDownloadMenu();
+        }
+    });
+
+    downloadPanel?.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+            e.preventDefault();
+            closeDownloadMenu(true);
+            return;
+        }
+        if ((e.key === "ArrowDown" || e.key === "ArrowUp") && downloadItems.length > 0) {
+            e.preventDefault();
+            const activeIndex = downloadItems.indexOf(document.activeElement as HTMLAnchorElement);
+            const nextIndex = e.key === "ArrowDown"
+                ? (activeIndex + 1) % downloadItems.length
+                : (activeIndex - 1 + downloadItems.length) % downloadItems.length;
+            downloadItems[nextIndex]?.focus();
+        }
+    });
+
+    downloadItems.forEach((item) => {
+        item.addEventListener("click", () => closeDownloadMenu());
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!downloadMenu?.contains(e.target as Node)) closeDownloadMenu();
+    });
+
+    downloadMenu?.addEventListener("focusout", (e) => {
+        if (!downloadMenu.contains(e.relatedTarget as Node)) closeDownloadMenu();
+    });
 </script>
